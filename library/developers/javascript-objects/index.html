@@ -43,7 +43,7 @@
       },
       "dateModified": "2026-12-10",
       "educationalLevel": "beginner",
-      "timeRequired": "PT4M",
+      "timeRequired": "PT5M",
       "inLanguage": "en",
       "isAccessibleForFree": true
     },
@@ -109,8 +109,9 @@
 </div>
 
 <main>
-<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">Objects: the job card</h1><p class="lib-lead">Learn JavaScript objects by giving every phone in Tunde's stall its own job card.</p></div></section><div class="reading"><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>4 min read</span></p><article class="lesson"><h2>The situation</h2>
+<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">Objects: the job card</h1><p class="lib-lead">Learn JavaScript objects by giving every phone in Tunde's stall its own job card.</p></div></section><div class="reading"><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>5 min read</span></p><article class="lesson"><h2>The situation</h2>
 <p>The queue says &quot;Tecno&quot;, but whose is it? What is wrong with it? Tunde needs more than a name.</p>
+<p>Ada returns and asks for her phone. There are two black Tecnos on the shelf. Tunde holds up one, then the other, and Ada folds her arms. Kemi slides a small card across the counter.</p>
 <h2>Scene 1: A card with labels</h2>
 <p>An <strong>object</strong> keeps related facts together. Each fact has a name, called a <strong>property</strong>.</p>
 <pre><code><span class="t-key">const</span> job = {
@@ -124,12 +125,16 @@ console.<span class="t-fn">log</span>(job.price);</code></pre>
 <p>Output:</p>
 <pre><code>Ada
 8500</code></pre>
+<h3>Why this output?</h3>
+<p><code>job.owner</code> means &quot;on this card, read the line labelled owner&quot;, which says <code>Ada</code>. <code>job.price</code> reads the price line, <code>8500</code>. The other lines are still there; we did not ask for them.</p>
 <h2>Scene 2: Updating the card</h2>
 <pre><code><span class="t-key">const</span> job = { owner: <span class="t-str">&quot;Ada&quot;</span>, fixed: <span class="t-lit">false</span> };
 job.fixed = <span class="t-lit">true</span>;
 console.<span class="t-fn">log</span>(job.owner + <span class="t-str">&quot; fixed: &quot;</span> + job.fixed);</code></pre>
 <p>Output:</p>
 <pre><code>Ada fixed: true</code></pre>
+<h3>Why this output?</h3>
+<p>The card began with <code>fixed: false</code>. When Ada&#39;s screen was done, <code>job.fixed = true</code> crossed that out and wrote the new fact. The print happens after the change, so it joins the owner, the words and the new value into <code>Ada fixed: true</code>.</p>
 <p><strong>Tunde:</strong> &quot;So the dot means &#39;look on this card for&#39;?&quot;</p>
 <p><strong>Kemi:</strong> &quot;That is a good way to read it.&quot;</p>
 <blockquote>

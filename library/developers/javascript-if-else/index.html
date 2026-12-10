@@ -43,7 +43,7 @@
       },
       "dateModified": "2026-12-10",
       "educationalLevel": "beginner",
-      "timeRequired": "PT4M",
+      "timeRequired": "PT5M",
       "inLanguage": "en",
       "isAccessibleForFree": true
     },
@@ -109,8 +109,10 @@
 </div>
 
 <main>
-<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">If and else: do you have the part?</h1><p class="lib-lead">Learn JavaScript if, else if and else as Tunde decides what to tell each customer.</p></div></section><div class="reading"><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>4 min read</span></p><article class="lesson"><h2>The situation</h2>
+<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">If and else: do you have the part?</h1><p class="lib-lead">Learn JavaScript if, else if and else as Tunde decides what to tell each customer.</p></div></section><div class="reading"><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>5 min read</span></p><article class="lesson"><h2>The situation</h2>
 <p>A customer asks, &quot;Can you fix it today?&quot; The honest answer depends on two things: is the screen in stock, and has a deposit been paid?</p>
+<p>Yesterday Tunde said &quot;yes&quot; to everyone. By evening Mr Okon was standing at the stall, waiting for a screen that was still in a shop across the market.</p>
+<p>&quot;Before you promise,&quot; says Kemi, &quot;ask the same questions, in the same order, every time.&quot;</p>
 <h2>Scene 1: Choosing a reply</h2>
 <p><code>if</code> runs its steps only when a condition is true. <code>else if</code> checks another one, and <code>else</code> catches the rest. <code>&amp;&amp;</code> means <strong>and</strong>.</p>
 <pre><code><span class="t-key">function</span> <span class="t-fn">reply</span>(inStock, paid) {
@@ -129,6 +131,8 @@ console.<span class="t-fn">log</span>(<span class="t-fn">reply</span>(<span clas
 <pre><code>Come back by 4pm
 Please pay a deposit
 I must order the screen</code></pre>
+<h3>Why this output?</h3>
+<p>The three lines are three customers. The first has a screen in stock and has paid, so both sides of <code>&amp;&amp;</code> are true. The second has a screen in stock but no deposit, so the first test fails and <code>else if</code> catches it. The third has no screen: both tests fail, even with money paid, so <code>else</code> answers.</p>
 <p><strong>Tunde:</strong> &quot;It stops at the first one that fits?&quot;</p>
 <p><strong>Kemi:</strong> &quot;Yes, so put the most specific question first.&quot;</p>
 <blockquote>

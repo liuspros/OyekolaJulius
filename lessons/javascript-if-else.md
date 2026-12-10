@@ -6,7 +6,7 @@ language: javascript
 order: 3
 level: beginner
 summary: "Learn JavaScript if, else if and else as Tunde decides what to tell each customer."
-readingMinutes: 4
+readingMinutes: 5
 nextLesson: javascript-arrays
 updated: 2026-12-10
 ---
@@ -16,6 +16,10 @@ updated: 2026-12-10
 ## The situation
 
 A customer asks, "Can you fix it today?" The honest answer depends on two things: is the screen in stock, and has a deposit been paid?
+
+Yesterday Tunde said "yes" to everyone. By evening Mr Okon was standing at the stall, waiting for a screen that was still in a shop across the market.
+
+"Before you promise," says Kemi, "ask the same questions, in the same order, every time."
 
 ## Scene 1: Choosing a reply
 
@@ -43,6 +47,10 @@ Come back by 4pm
 Please pay a deposit
 I must order the screen
 ```
+
+### Why this output?
+
+The three lines are three customers. The first has a screen in stock and has paid, so both sides of `&&` are true. The second has a screen in stock but no deposit, so the first test fails and `else if` catches it. The third has no screen: both tests fail, even with money paid, so `else` answers.
 
 **Tunde:** "It stops at the first one that fits?"
 

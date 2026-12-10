@@ -52,6 +52,10 @@ Packing buns
 Packing meat pie
 ```
 
+### Why this output?
+
+The loop picks up the tray's items one at a time, in order. First `item` is bread, then buns, then meat pie. The indented line runs once for each, so we get three lines.
+
 **After each round**
 
 | Round | `item` holds | What happened |
@@ -88,6 +92,10 @@ Running total: 1350
 Order total: ₦1350
 ```
 
+### Why this output?
+
+`total` starts at 0. Adding 700 gives 700, adding 250 gives 950, and adding 400 gives 1350. The indented `print` runs every round. The last line is not indented, so it runs once, after the loop.
+
 **After each round**
 
 | Round | `price` holds | `total` holds | What happened |
@@ -121,6 +129,10 @@ Baking tray 1
 Baking tray 2
 Baking tray 3
 ```
+
+### Why this output?
+
+`range(1, 4)` gives 1, 2 and 3. It starts at the first number and stops before the second, so there is no tray 4.
 
 **After each round**
 
@@ -184,6 +196,10 @@ print("Order total: ₦" + str(total))
 ```text
 Order total: ₦1650
 ```
+
+### Why this output?
+
+The four prices are added one after another: 700, 950, 1350, then 1650. Only the final total shows because `print` is outside the loop.
 
 </details>
 

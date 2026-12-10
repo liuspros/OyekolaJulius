@@ -43,7 +43,7 @@
       },
       "dateModified": "2026-12-10",
       "educationalLevel": "beginner",
-      "timeRequired": "PT4M",
+      "timeRequired": "PT5M",
       "inLanguage": "en",
       "isAccessibleForFree": true
     },
@@ -109,9 +109,11 @@
 </div>
 
 <main>
-<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">Functions: Tunde writes the price rule once</h1><p class="lib-lead">Learn JavaScript functions as Tunde stops redoing the same bill by hand.</p></div></section><div class="reading"><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>4 min read</span></p><article class="lesson"><h2>The situation</h2>
+<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">Functions: Tunde writes the price rule once</h1><p class="lib-lead">Learn JavaScript functions as Tunde stops redoing the same bill by hand.</p></div></section><div class="reading"><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>5 min read</span></p><article class="lesson"><h2>The situation</h2>
 <p>Every customer means the same sum: screen price times number of phones, minus a discount. Tunde keeps redoing it, and by evening one bill is wrong.</p>
 <p>&quot;Teach the computer the rule once,&quot; says Kemi. &quot;Then just give it the numbers.&quot;</p>
+<p>It starts at noon. Mrs Bello brings two phones and asks for &quot;something off&quot;. Tunde scribbles on the back of a receipt, crosses it out and scribbles again. She watches him, then watches the door.</p>
+<p>&quot;Last time you charged my sister less,&quot; she says. Kemi looks up from her laptop.</p>
 <h2>Scene 1: Saving the steps</h2>
 <p>A <strong>function</strong> is a named set of steps. The words in the brackets are <strong>parameters</strong>, the blanks to fill in. <code>return</code> hands back the answer.</p>
 <pre><code><span class="t-key">function</span> <span class="t-fn">bill</span>(phones, discount) {
@@ -122,6 +124,8 @@ console.<span class="t-fn">log</span>(<span class="t-fn">bill</span>(<span class
 <p>Output:</p>
 <pre><code>8500
 24000</code></pre>
+<h3>Why this output?</h3>
+<p>In the first call, <code>phones</code> is 1 and <code>discount</code> is 0, so the sum is 1 × 8500 − 0, which is <code>8500</code>. In the second, the blanks are 3 and 1500: 3 × 8500 is 25500, minus 1500 leaves <code>24000</code>. The rule stayed the same. Only the numbers changed.</p>
 <p><strong>Tunde:</strong> &quot;So <code>bill(3, 1500)</code> means three phones with ₦1,500 off?&quot;</p>
 <p><strong>Kemi:</strong> &quot;Exactly. That is <strong>calling</strong> the function.&quot;</p>
 <blockquote>

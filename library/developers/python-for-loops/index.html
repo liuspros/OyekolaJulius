@@ -130,6 +130,8 @@
 <pre><code>Packing bread
 Packing buns
 Packing meat pie</code></pre>
+<h3>Why this output?</h3>
+<p>The loop picks up the tray&#39;s items one at a time, in order. First <code>item</code> is bread, then buns, then meat pie. The indented line runs once for each, so we get three lines.</p>
 <p><strong>After each round</strong></p>
 <table>
 <thead>
@@ -173,6 +175,8 @@ total = <span class="t-num">0</span>
 Running total: 950
 Running total: 1350
 Order total: ₦1350</code></pre>
+<h3>Why this output?</h3>
+<p><code>total</code> starts at 0. Adding 700 gives 700, adding 250 gives 950, and adding 400 gives 1350. The indented <code>print</code> runs every round. The last line is not indented, so it runs once, after the loop.</p>
 <p><strong>After each round</strong></p>
 <table>
 <thead>
@@ -222,6 +226,8 @@ Order total: ₦1350</code></pre>
 <pre><code>Baking tray 1
 Baking tray 2
 Baking tray 3</code></pre>
+<h3>Why this output?</h3>
+<p><code>range(1, 4)</code> gives 1, 2 and 3. It starts at the first number and stops before the second, so there is no tray 4.</p>
 <p><strong>After each round</strong></p>
 <table>
 <thead>
@@ -280,6 +286,8 @@ total = <span class="t-num">0</span>
 <span class="t-fn">print</span>(<span class="t-str">&quot;Order total: ₦&quot;</span> + <span class="t-fn">str</span>(total))</code></pre>
 <p><strong>Output:</strong></p>
 <pre><code>Order total: ₦1650</code></pre>
+<h3>Why this output?</h3>
+<p>The four prices are added one after another: 700, 950, 1350, then 1650. Only the final total shows because <code>print</code> is outside the loop.</p>
 </details>
 
 <h2>Chinedu&#39;s recap notes</h2>

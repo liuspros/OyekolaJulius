@@ -43,7 +43,7 @@
       },
       "dateModified": "2026-12-10",
       "educationalLevel": "beginner",
-      "timeRequired": "PT4M",
+      "timeRequired": "PT5M",
       "inLanguage": "en",
       "isAccessibleForFree": true
     },
@@ -109,8 +109,9 @@
 </div>
 
 <main>
-<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">Loops: closing time</h1><p class="lib-lead">Learn JavaScript for...of loops as Tunde totals the day's money from his job cards.</p></div></section><div class="reading"><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>4 min read</span></p><article class="lesson"><h2>The situation</h2>
+<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">Loops: closing time</h1><p class="lib-lead">Learn JavaScript for...of loops as Tunde totals the day's money from his job cards.</p></div></section><div class="reading"><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>5 min read</span></p><article class="lesson"><h2>The situation</h2>
 <p>It is 7pm. Tunde has a pile of job cards and wants to know what he earned. Only fixed phones count.</p>
+<p>The generator is off and Computer Village is emptying. Tunde spreads the day&#39;s cards on the counter and starts adding on his fingers. He gets one answer, then a different one. Kemi opens the laptop again.</p>
 <h2>Scene 1: One card at a time</h2>
 <p>A <code>for...of</code> loop repeats its steps once for every item in an array.</p>
 <pre><code><span class="t-key">const</span> jobs = [
@@ -127,6 +128,8 @@
 console.<span class="t-fn">log</span>(total);</code></pre>
 <p>Output:</p>
 <pre><code>14500</code></pre>
+<h3>Why this output?</h3>
+<p>Follow the cards. <code>total</code> starts at 0. Ada&#39;s phone is fixed, so it becomes 8500. Bola&#39;s is not fixed, so the <code>if</code> skips it and the total stays 8500. Chidi&#39;s is fixed, so 8500 + 6000 gives <code>14500</code>. It prints once because <code>console.log</code> sits after the loop, not inside it.</p>
 <p><strong>Tunde:</strong> &quot;Why is <code>total</code> made with <code>let</code>?&quot;</p>
 <p><strong>Kemi:</strong> &quot;Because it grows. It starts at 0 and adds each fixed job.&quot;</p>
 <blockquote>

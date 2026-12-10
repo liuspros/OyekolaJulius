@@ -43,7 +43,7 @@
       },
       "dateModified": "2026-12-10",
       "educationalLevel": "beginner",
-      "timeRequired": "PT4M",
+      "timeRequired": "PT5M",
       "inLanguage": "en",
       "isAccessibleForFree": true
     },
@@ -109,8 +109,9 @@
 </div>
 
 <main>
-<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">Arrays: the repair queue</h1><p class="lib-lead">Learn JavaScript arrays by turning Tunde's waiting phones into a queue.</p></div></section><div class="reading"><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>4 min read</span></p><article class="lesson"><h2>The situation</h2>
+<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">Arrays: the repair queue</h1><p class="lib-lead">Learn JavaScript arrays by turning Tunde's waiting phones into a queue.</p></div></section><div class="reading"><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>5 min read</span></p><article class="lesson"><h2>The situation</h2>
 <p>Three phones are waiting. Tunde has a variable for each, and a fourth customer is walking in.</p>
+<p>&quot;I was here first!&quot; says the man with the Tecno. The woman with the Infinix disagrees. Tunde has written their phones on scraps of paper, and the fan has just blown them off the counter.</p>
 <h2>Scene 1: One list</h2>
 <p>An <strong>array</strong> is an ordered list. Counting starts at 0.</p>
 <pre><code><span class="t-key">const</span> queue = [<span class="t-str">&quot;Tecno&quot;</span>, <span class="t-str">&quot;Infinix&quot;</span>, <span class="t-str">&quot;iPhone&quot;</span>];
@@ -119,6 +120,8 @@ console.<span class="t-fn">log</span>(queue.length);</code></pre>
 <p>Output:</p>
 <pre><code>Tecno
 3</code></pre>
+<h3>Why this output?</h3>
+<p>The queue was written in the order people arrived: Tecno, Infinix, iPhone. Counting starts at 0, so <code>queue[0]</code> is the first one, <code>Tecno</code>. <code>length</code> counts the items, so it prints <code>3</code>, even though the last position is number 2.</p>
 <h2>Scene 2: People come and go</h2>
 <p><code>push</code> adds to the end. <code>shift</code> removes from the front and hands that item back.</p>
 <pre><code><span class="t-key">const</span> queue = [<span class="t-str">&quot;Tecno&quot;</span>, <span class="t-str">&quot;Infinix&quot;</span>];
@@ -129,6 +132,14 @@ console.<span class="t-fn">log</span>(queue.<span class="t-fn">join</span>(<span
 <p>Output:</p>
 <pre><code>Tecno
 Infinix, Samsung</code></pre>
+<h3>Why this output?</h3>
+<ol>
+<li>The queue starts as <code>Tecno, Infinix</code>.</li>
+<li><code>push</code> puts Samsung at the back: <code>Tecno, Infinix, Samsung</code>.</li>
+<li><code>shift</code> takes Tecno from the front and saves it in <code>next</code>, so the first line printed is <code>Tecno</code>.</li>
+<li>Tecno has left the queue, so <code>join</code> prints the two still waiting: <code>Infinix, Samsung</code>.</li>
+</ol>
+<p>Samsung came last, so it stands last. Nobody jumps the line.</p>
 <p><strong>Tunde:</strong> &quot;The list is <code>const</code>, but it changed!&quot;</p>
 <p><strong>Kemi:</strong> &quot;The padlock stops you swapping the whole list. You can still change what is inside.&quot;</p>
 <blockquote>

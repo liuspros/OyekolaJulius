@@ -56,6 +56,10 @@ Tunde Fix
 3
 ```
 
+### Why this output?
+
+Each `console.log` asks the computer to open one drawer and show what is inside. They run from top to bottom, so we see the stall's name, then the price, then the number of phones. The labels are not printed, only the contents.
+
 **What the program remembers now**
 
 | Drawer (variable) | Holds | Kind of thing |
@@ -88,6 +92,10 @@ console.log(screenPrice);
 9500
 ```
 
+### Why this output?
+
+The drawer first held 8500. The second line replaced it with 9500. A drawer holds one value at a time, so the old price is gone when we print.
+
 Changing the padlocked name does not:
 
 ```js
@@ -100,6 +108,10 @@ shopName = "Tunde Fix Ltd";
 ```text
 TypeError: Assignment to constant variable.
 ```
+
+### Why this output?
+
+`shopName` was made with `const`, the padlocked drawer. The second line tries to put something new inside, so JavaScript stops and reports an error. The old name stays.
 
 **Tunde:** "So the padlock stopped me."
 
@@ -135,6 +147,10 @@ console.log("Total bill: ₦" + total);
 ```text
 Total bill: ₦19000
 ```
+
+### Why this output?
+
+The computer reads the two drawers, 9500 and 2, and multiplies them to get `19000`. The `+` then joins that number to the words "Total bill: ₦".
 
 **What the program remembers now**
 
@@ -172,6 +188,10 @@ string number boolean
 true
 ```
 
+### Why this output?
+
+`typeof` reports the kind of thing in each drawer: the name is a `string` (text), the price a `number`, and `isFixed` a `boolean` (true or false). The second line prints `true` because we changed it from `false` after the repair.
+
 **What the program remembers now**
 
 | Drawer (variable) | Holds | Kind of thing |
@@ -199,6 +219,10 @@ console.log(8500 + 1);
 85001
 8501
 ```
+
+### Why this output?
+
+`"8500"` has quotes, so it is text. `+` glues the 1 onto the end, giving `85001`. Without quotes, 8500 is a number, so `+` adds and gives `8501`. This is how a bill can silently go very wrong.
 
 **Kemi:** "The first one is the text '8500' with a '1' stuck on the end. If you want to do sums, leave the quotes off."
 
@@ -242,6 +266,10 @@ console.log("Total bill: ₦" + total);
 ```text
 Total bill: ₦11000
 ```
+
+### Why this output?
+
+The screen is 9500 and the guard is 1500. Added as numbers they make `11000`, which is then joined to the words.
 
 </details>
 

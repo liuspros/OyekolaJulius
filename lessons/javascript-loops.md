@@ -6,7 +6,7 @@ language: javascript
 order: 6
 level: beginner
 summary: "Learn JavaScript for...of loops as Tunde totals the day's money from his job cards."
-readingMinutes: 4
+readingMinutes: 5
 updated: 2026-12-10
 ---
 
@@ -15,6 +15,8 @@ updated: 2026-12-10
 ## The situation
 
 It is 7pm. Tunde has a pile of job cards and wants to know what he earned. Only fixed phones count.
+
+The generator is off and Computer Village is emptying. Tunde spreads the day's cards on the counter and starts adding on his fingers. He gets one answer, then a different one. Kemi opens the laptop again.
 
 ## Scene 1: One card at a time
 
@@ -40,6 +42,10 @@ Output:
 ```
 14500
 ```
+
+### Why this output?
+
+Follow the cards. `total` starts at 0. Ada's phone is fixed, so it becomes 8500. Bola's is not fixed, so the `if` skips it and the total stays 8500. Chidi's is fixed, so 8500 + 6000 gives `14500`. It prints once because `console.log` sits after the loop, not inside it.
 
 **Tunde:** "Why is `total` made with `let`?"
 

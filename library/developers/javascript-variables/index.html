@@ -134,6 +134,8 @@ console.<span class="t-fn">log</span>(phonesWaiting);</code></pre>
 <pre><code>Tunde Fix
 8500
 3</code></pre>
+<h3>Why this output?</h3>
+<p>Each <code>console.log</code> asks the computer to open one drawer and show what is inside. They run from top to bottom, so we see the stall&#39;s name, then the price, then the number of phones. The labels are not printed, only the contents.</p>
 <p><strong>What the program remembers now</strong></p>
 <table>
 <thead>
@@ -172,11 +174,15 @@ screenPrice = <span class="t-num">9500</span>;
 console.<span class="t-fn">log</span>(screenPrice);</code></pre>
 <p><strong>Output:</strong></p>
 <pre><code>9500</code></pre>
+<h3>Why this output?</h3>
+<p>The drawer first held 8500. The second line replaced it with 9500. A drawer holds one value at a time, so the old price is gone when we print.</p>
 <p>Changing the padlocked name does not:</p>
 <pre><code><span class="t-key">const</span> shopName = <span class="t-str">&quot;Tunde Fix&quot;</span>;
 shopName = <span class="t-str">&quot;Tunde Fix Ltd&quot;</span>;</code></pre>
 <p><strong>Output:</strong></p>
 <pre><code>TypeError: Assignment to constant variable.</code></pre>
+<h3>Why this output?</h3>
+<p><code>shopName</code> was made with <code>const</code>, the padlocked drawer. The second line tries to put something new inside, so JavaScript stops and reports an error. The old name stays.</p>
 <p><strong>Tunde:</strong> &quot;So the padlock stopped me.&quot;</p>
 <p><strong>Kemi:</strong> &quot;Exactly. The error is the program telling you that you tried to change something you promised not to.&quot;</p>
 <p><strong>What the program remembers now</strong></p>
@@ -217,6 +223,8 @@ shopName = <span class="t-str">&quot;Tunde Fix Ltd&quot;</span>;</code></pre>
 console.<span class="t-fn">log</span>(<span class="t-str">&quot;Total bill: ₦&quot;</span> + total);</code></pre>
 <p><strong>Output:</strong></p>
 <pre><code>Total bill: ₦19000</code></pre>
+<h3>Why this output?</h3>
+<p>The computer reads the two drawers, 9500 and 2, and multiplies them to get <code>19000</code>. The <code>+</code> then joins that number to the words &quot;Total bill: ₦&quot;.</p>
 <p><strong>What the program remembers now</strong></p>
 <table>
 <thead>
@@ -260,6 +268,8 @@ console.<span class="t-fn">log</span>(isFixed);</code></pre>
 <p><strong>Output:</strong></p>
 <pre><code>string number boolean
 true</code></pre>
+<h3>Why this output?</h3>
+<p><code>typeof</code> reports the kind of thing in each drawer: the name is a <code>string</code> (text), the price a <code>number</code>, and <code>isFixed</code> a <code>boolean</code> (true or false). The second line prints <code>true</code> because we changed it from <code>false</code> after the repair.</p>
 <p><strong>What the program remembers now</strong></p>
 <table>
 <thead>
@@ -296,6 +306,8 @@ console.<span class="t-fn">log</span>(<span class="t-num">8500</span> + <span cl
 <p><strong>Output:</strong></p>
 <pre><code>85001
 8501</code></pre>
+<h3>Why this output?</h3>
+<p><code>&quot;8500&quot;</code> has quotes, so it is text. <code>+</code> glues the 1 onto the end, giving <code>85001</code>. Without quotes, 8500 is a number, so <code>+</code> adds and gives <code>8501</code>. This is how a bill can silently go very wrong.</p>
 <p><strong>Kemi:</strong> &quot;The first one is the text &#39;8500&#39; with a &#39;1&#39; stuck on the end. If you want to do sums, leave the quotes off.&quot;</p>
 <h2>Try it yourself</h2>
 <p><strong>1. Predict first.</strong> Two more phones arrive. What do you think this prints? Write your guess before you run it, in a new file.</p>
@@ -320,6 +332,8 @@ console.<span class="t-fn">log</span>(phonesWaiting);</code></pre>
 console.<span class="t-fn">log</span>(<span class="t-str">&quot;Total bill: ₦&quot;</span> + total);</code></pre>
 <p><strong>Output:</strong></p>
 <pre><code>Total bill: ₦11000</code></pre>
+<h3>Why this output?</h3>
+<p>The screen is 9500 and the guard is 1500. Added as numbers they make <code>11000</code>, which is then joined to the words.</p>
 </details>
 
 <h2>Kemi&#39;s recap notes</h2>

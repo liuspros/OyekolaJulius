@@ -6,7 +6,7 @@ language: javascript
 order: 5
 level: beginner
 summary: "Learn JavaScript objects by giving every phone in Tunde's stall its own job card."
-readingMinutes: 4
+readingMinutes: 5
 nextLesson: javascript-loops
 updated: 2026-12-10
 ---
@@ -16,6 +16,8 @@ updated: 2026-12-10
 ## The situation
 
 The queue says "Tecno", but whose is it? What is wrong with it? Tunde needs more than a name.
+
+Ada returns and asks for her phone. There are two black Tecnos on the shelf. Tunde holds up one, then the other, and Ada folds her arms. Kemi slides a small card across the counter.
 
 ## Scene 1: A card with labels
 
@@ -39,6 +41,10 @@ Ada
 8500
 ```
 
+### Why this output?
+
+`job.owner` means "on this card, read the line labelled owner", which says `Ada`. `job.price` reads the price line, `8500`. The other lines are still there; we did not ask for them.
+
 ## Scene 2: Updating the card
 
 ```js
@@ -52,6 +58,10 @@ Output:
 ```
 Ada fixed: true
 ```
+
+### Why this output?
+
+The card began with `fixed: false`. When Ada's screen was done, `job.fixed = true` crossed that out and wrote the new fact. The print happens after the change, so it joins the owner, the words and the new value into `Ada fixed: true`.
 
 **Tunde:** "So the dot means 'look on this card for'?"
 

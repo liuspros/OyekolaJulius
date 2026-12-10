@@ -6,7 +6,7 @@ language: javascript
 order: 2
 level: beginner
 summary: "Learn JavaScript functions as Tunde stops redoing the same bill by hand."
-readingMinutes: 4
+readingMinutes: 5
 nextLesson: javascript-if-else
 updated: 2026-12-10
 ---
@@ -18,6 +18,10 @@ updated: 2026-12-10
 Every customer means the same sum: screen price times number of phones, minus a discount. Tunde keeps redoing it, and by evening one bill is wrong.
 
 "Teach the computer the rule once," says Kemi. "Then just give it the numbers."
+
+It starts at noon. Mrs Bello brings two phones and asks for "something off". Tunde scribbles on the back of a receipt, crosses it out and scribbles again. She watches him, then watches the door.
+
+"Last time you charged my sister less," she says. Kemi looks up from her laptop.
 
 ## Scene 1: Saving the steps
 
@@ -37,6 +41,10 @@ Output:
 8500
 24000
 ```
+
+### Why this output?
+
+In the first call, `phones` is 1 and `discount` is 0, so the sum is 1 × 8500 − 0, which is `8500`. In the second, the blanks are 3 and 1500: 3 × 8500 is 25500, minus 1500 leaves `24000`. The rule stayed the same. Only the numbers changed.
 
 **Tunde:** "So `bill(3, 1500)` means three phones with ₦1,500 off?"
 
