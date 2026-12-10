@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For loops: packing a big order at Amaka's bakery | Oyekola Julius</title>
+<meta name="description" content="Learn Python for loops by helping Amaka pack and total a big bakery order without writing the same line again and again.">
+<link rel="canonical" href="https://oyekolajulius.vercel.app/library/developers/python-for-loops/">
+<meta name="theme-color" content="#0A0510">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta property="og:site_name" content="Oyekola Julius">
+<meta property="og:title" content="For loops: packing a big order at Amaka's bakery | Oyekola Julius">
+<meta property="og:description" content="Learn Python for loops by helping Amaka pack and total a big bakery order without writing the same line again and again.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://oyekolajulius.vercel.app/library/developers/python-for-loops/">
+<meta property="og:image" content="https://oyekolajulius.vercel.app/headshot.jpg">
+<meta property="og:image:width" content="726">
+<meta property="og:image:height" content="726">
+<meta property="og:locale" content="en_NG">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="For loops: packing a big order at Amaka's bakery | Oyekola Julius">
+<meta name="twitter:description" content="Learn Python for loops by helping Amaka pack and total a big bakery order without writing the same line again and again.">
+<meta name="twitter:image" content="https://oyekolajulius.vercel.app/headshot.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "LearningResource",
+        "TechArticle"
+      ],
+      "headline": "For loops: packing a big order at Amaka's bakery",
+      "description": "Learn Python for loops by helping Amaka pack and total a big bakery order without writing the same line again and again.",
+      "url": "https://oyekolajulius.vercel.app/library/developers/python-for-loops/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://oyekolajulius.vercel.app/#person",
+        "name": "Oyekola Julius",
+        "url": "https://oyekolajulius.vercel.app/"
+      },
+      "dateModified": "2026-11-25",
+      "educationalLevel": "beginner",
+      "timeRequired": "PT6M",
+      "inLanguage": "en",
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://oyekolajulius.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Library",
+          "item": "https://oyekolajulius.vercel.app/library/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Developers Library",
+          "item": "https://oyekolajulius.vercel.app/library/developers/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "For loops: packing a big order at Amaka's bakery",
+          "item": "https://oyekolajulius.vercel.app/library/developers/python-for-loops/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Anton&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/library.css">
+</head>
+<body>
+
+
+<header class="nav-wrap">
+  <button class="pill-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menuOverlay">Menu</button>
+  <a href="#contact" class="pill-btn contact-btn">Contact</a>
+</header>
+
+<div class="menu-overlay" id="menuOverlay">
+  <nav class="menu-links" aria-label="Main">
+    <a href="/#top">Home</a>
+    <a href="/#bio">Bio</a>
+    <a href="/#journey">Journey</a>
+    <a href="/#lius">Lius Creatives</a>
+    <a href="/library/">Library</a>
+    <a href="/#voice">Voice</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+
+<main>
+<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">For loops: packing a big order at Amaka's bakery</h1><p class="lib-lead">Learn Python for loops by helping Amaka pack and total a big bakery order without writing the same line again and again.</p></div></section><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>6 min read</span></p><article class="lesson"><h2>The situation</h2>
+<p>Amaka&#39;s bakery in Surulere has just won its first big order: a church committee wants bread, buns and meat pies for a Sunday event. Amaka has already put the items on a tray in her program, but she is packing them by writing one <code>print</code> line per item.</p>
+<p>With three items that&#39;s fine. Then the committee phones to say the list is growing to fifty. Her brother Chinedu, a software engineer, watches her copy and paste the same line again and again.</p>
+<p>&quot;You don&#39;t need fifty lines,&quot; Chinedu says. &quot;You need to say &#39;do this for every item on the tray&#39; once.&quot;</p>
+<h2>What Amaka needs to learn</h2>
+<ul>
+<li>How a <code>for</code> loop repeats the same steps for every item in a list</li>
+<li>How a loop can keep a running total as it goes</li>
+<li>How <code>range</code> makes a loop run a set number of times</li>
+</ul>
+<h2>Scene 1: Do this for every item on the tray</h2>
+<p>Chinedu types a short program. Amaka&#39;s tray is a list of three things.</p>
+<p><strong>Amaka:</strong> &quot;What&#39;s <code>item</code> doing there? I never made it.&quot;</p>
+<p><strong>Chinedu:</strong> &quot;The loop makes it for you. On each round, <code>item</code> is a drawer that holds the next thing from the tray. Programmers call this a <strong>for loop</strong>.&quot;</p>
+<pre><code class="language-python">tray = [&quot;bread&quot;, &quot;buns&quot;, &quot;meat pie&quot;]
+for item in tray:
+    print(&quot;Packing&quot;, item)
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code class="language-text">Packing bread
+Packing buns
+Packing meat pie
+</code></pre>
+<p><strong>After each round</strong></p>
+<table>
+<thead>
+<tr>
+<th>Round</th>
+<th><code>item</code> holds</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>&quot;bread&quot;</td>
+<td>printed &quot;Packing bread&quot;</td>
+</tr>
+<tr>
+<td>2</td>
+<td>&quot;buns&quot;</td>
+<td>printed &quot;Packing buns&quot;</td>
+</tr>
+<tr>
+<td>3</td>
+<td>&quot;meat pie&quot;</td>
+<td>printed &quot;Packing meat pie&quot;</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Tip:</strong> The indented lines under <code>for</code> are the steps the loop repeats. Indentation is how Python knows what belongs inside.</p>
+</blockquote>
+<h2>Scene 2: Keeping a running total</h2>
+<p>The committee wants to know the bill. Amaka has a list of prices: ₦700 for the bread, ₦250 for the buns and ₦400 for the meat pie. She wants the total, but she can&#39;t add a list in her head.</p>
+<p><strong>Amaka:</strong> &quot;Can the loop remember something between rounds?&quot;</p>
+<p><strong>Chinedu:</strong> &quot;Yes, if you make a drawer <em>before</em> the loop starts. Start <code>total</code> at zero, and add one price to it each round.&quot;</p>
+<pre><code class="language-python">prices = [700, 250, 400]
+total = 0
+for price in prices:
+    total = total + price
+    print(&quot;Running total:&quot;, total)
+print(&quot;Order total: ₦&quot; + str(total))
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code class="language-text">Running total: 700
+Running total: 950
+Running total: 1350
+Order total: ₦1350
+</code></pre>
+<p><strong>After each round</strong></p>
+<table>
+<thead>
+<tr>
+<th>Round</th>
+<th><code>price</code> holds</th>
+<th><code>total</code> holds</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>start</td>
+<td>not made yet</td>
+<td>0</td>
+<td><code>total</code> created before the loop</td>
+</tr>
+<tr>
+<td>1</td>
+<td>700</td>
+<td>700</td>
+<td>0 + 700</td>
+</tr>
+<tr>
+<td>2</td>
+<td>250</td>
+<td>950</td>
+<td>700 + 250</td>
+</tr>
+<tr>
+<td>3</td>
+<td>400</td>
+<td>1350</td>
+<td>950 + 400</td>
+</tr>
+</tbody></table>
+<p>The last line sits outside the loop because it isn&#39;t indented, so it runs once, after the loop ends.</p>
+<blockquote>
+<p><strong>Tip:</strong> Make the total drawer before the loop and update it inside. If you make it inside, it resets to zero every round.</p>
+</blockquote>
+<h2>Scene 3: Do it exactly this many times</h2>
+<p>Amaka wants to label the trays she bakes, numbered 1, 2 and 3. There&#39;s no list this time, just a count.</p>
+<p><strong>Amaka:</strong> &quot;Do I have to build a list of numbers first?&quot;</p>
+<p><strong>Chinedu:</strong> &quot;No. <code>range</code> hands the loop a counting sequence. <code>range(1, 4)</code> gives it 1, 2, 3.&quot;</p>
+<pre><code class="language-python">for tray_number in range(1, 4):
+    print(&quot;Baking tray&quot;, tray_number)
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code class="language-text">Baking tray 1
+Baking tray 2
+Baking tray 3
+</code></pre>
+<p><strong>After each round</strong></p>
+<table>
+<thead>
+<tr>
+<th>Round</th>
+<th><code>tray_number</code> holds</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>1</td>
+<td>printed &quot;Baking tray 1&quot;</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>printed &quot;Baking tray 2&quot;</td>
+</tr>
+<tr>
+<td>3</td>
+<td>3</td>
+<td>printed &quot;Baking tray 3&quot;</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Tip:</strong> <code>range(1, 4)</code> starts at 1 and stops before 4.</p>
+</blockquote>
+<h2>Common mix-ups</h2>
+<p><strong>Amaka thought:</strong> &quot;<code>range(1, 4)</code> should give me 1, 2, 3 and 4.&quot;</p>
+<p>It stops one short of the second number. That&#39;s why the output above ends at tray 3. If she wanted four trays, she&#39;d write <code>range(1, 5)</code>.</p>
+<p><strong>Amaka thought:</strong> &quot;I&#39;ll set <code>total = 0</code> inside the loop so it&#39;s tidy.&quot;</p>
+<p>Then the total starts from zero on every round, and the last price is the only one that survives. Always make the running total before the loop.</p>
+<h2>Try it yourself</h2>
+<p><strong>1. Predict first.</strong> What do you think this prints? Write your guess before you run it, in a new file.</p>
+<pre><code class="language-python">count = 0
+for loaf in [&quot;bread&quot;, &quot;bread&quot;, &quot;buns&quot;]:
+    count = count + 1
+print(count)
+</code></pre>
+<details>
+<summary>Show the answer</summary>
+
+<p>It prints <code>3</code>. The loop runs once for each item in the list, and each round adds 1 to <code>count</code>. It never looks at what the loaf is, only that there&#39;s one more.</p>
+<p><strong>Output:</strong></p>
+<pre><code class="language-text">3
+</code></pre>
+</details>
+
+<p><strong>2. Extend the story.</strong> The committee adds a fourth item: puff-puff at ₦300. Add it to the <code>prices</code> list and print the new order total.</p>
+<details>
+<summary>Show a solution</summary>
+
+<pre><code class="language-python">prices = [700, 250, 400, 300]
+total = 0
+for price in prices:
+    total = total + price
+print(&quot;Order total: ₦&quot; + str(total))
+</code></pre>
+<p><strong>Output:</strong></p>
+<pre><code class="language-text">Order total: ₦1650
+</code></pre>
+</details>
+
+<h2>Chinedu&#39;s recap notes</h2>
+<ul>
+<li>If you want to do the same steps for every item in a list, use a <code>for</code> loop.</li>
+<li>If the loop needs to remember something between rounds, make a drawer before the loop and update it inside.</li>
+<li>If you want something to run an exact number of times, use <code>for ... in range(...)</code>.</li>
+<li>If the second number in <code>range</code> is 4, the loop stops at 3.</li>
+<li>If a line is indented under <code>for</code>, it repeats. If it isn&#39;t, it runs once, after the loop.</li>
+</ul>
+<h2>Where to go next</h2>
+<p>Amaka&#39;s code now handles an order of any size, but she copies the whole total calculation into the program for every new order. Next lesson, Chinedu shows her how to turn it into a recipe she can reuse: a function.</p>
+<h2>What we left out on purpose</h2>
+<ul>
+<li><code>while</code> loops, which repeat until something changes rather than once per item.</li>
+<li>Shortcuts like <code>total += price</code> and the built-in <code>sum()</code>. They come once the long way feels natural.</li>
+</ul>
+<h2>References</h2>
+<ul>
+<li><a href="https://docs.python.org/3/tutorial/controlflow.html#for-statements">Python docs: <code>for</code> statements</a></li>
+<li><a href="https://docs.python.org/3/tutorial/controlflow.html#the-range-function">Python docs: the <code>range()</code> function</a></li>
+</ul>
+</article><nav class="lesson-nav"><span></span><span></span></nav></section>
+</main>
+
+
+<footer class="site-footer tone-dark" id="contact">
+  <div class="section-inner footer-top">
+    <span class="footer-credit">Lius Creatives / Founder</span>
+    <a class="footer-credit footer-credit-right footer-link" href="/library/">Open resource library →</a>
+  </div>
+
+  <div class="section-inner footer-contact">
+    <a href="/#" class="pill-outline email-pill" id="emailPill">contact@oyekolajulius.com</a>
+    <div class="footer-socials">
+      <span>Socials</span>
+      <!-- Add your real profile URLs, then delete the "hidden" attribute on each one to show it. -->
+      <a href="https://about.me/oyekolajulius" class="social-circle" aria-label="About.me" rel="me noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></a>
+      <a href="https://linkedin.com/in/YOUR-HANDLE" class="social-circle" aria-label="LinkedIn" rel="me noopener" target="_blank" hidden><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.02-3.07-1.87-3.07-1.87 0-2.16 1.46-2.16 2.97V21h-4V9z"/></svg></a>
+      <a href="https://instagram.com/YOUR-HANDLE" class="social-circle" aria-label="Instagram" rel="me noopener" target="_blank" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://x.com/YOUR-HANDLE" class="social-circle" aria-label="X / Twitter" rel="me noopener" target="_blank" hidden><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23.3 22h-7.1l-5.5-7.2L4.4 22H1.3l8.1-9.3L1 2h7.3l5 6.6L18.9 2zm-1.2 18h1.7L7.4 4H5.6l12.1 16z"/></svg></a>
+      <a href="https://github.com/YOUR-HANDLE" class="social-circle" aria-label="GitHub" rel="me noopener" target="_blank" hidden><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.5c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.1.39-1.99 1.03-2.69-.1-.26-.45-1.29.1-2.69 0 0 .84-.27 2.75 1.02a9.4 9.4 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.4.2 2.43.1 2.69.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a>
+      <a href="/#" class="social-circle" id="footerWhatsapp" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.06-1.33A10 10 0 1 0 12 2zm5.6 14.3c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.83-.11a15 15 0 0 1-1.62-.6 12 12 0 0 1-4.6-4.06c-.68-.9-1.13-1.98-1.26-2.5-.13-.52-.02-1.02.24-1.4.22-.32.5-.5.72-.68.2-.16.4-.24.55-.24l.4.01c.13 0 .3-.05.47.36l.66 1.6c.06.14.1.3.02.48-.08.18-.13.29-.26.44l-.36.4c-.12.13-.25.27-.1.53.14.26.63 1.05 1.36 1.7.94.85 1.75 1.13 2 1.26.25.13.4.11.55-.06l.5-.6c.18-.22.34-.18.56-.1l1.5.7c.22.1.37.16.42.25.06.1.06.55-.18 1.24z"/></svg></a>
+    </div>
+  </div>
+
+  <div class="section-inner footer-name-row">
+    <h2 class="jr-heading footer-name wipe-heading" aria-label="Oyekola Julius">
+      <span class="line-mask"><span class="line-inner">OYEKOLA</span></span>
+      <span class="line-mask"><span class="line-inner">JULIU<span class="swash-letter">S</span></span></span>
+    </h2>
+    <img class="footer-thumb" src="/hero-portrait.jpeg" width="1152" height="849" alt="" loading="lazy" decoding="async">
+  </div>
+
+  <div class="section-inner footer-bottom">
+    <span id="year-wrap">&copy; <span id="year"></span> Oyekola Julius</span>
+    <span>Founder, Lius Creatives</span>
+  </div>
+</footer>
+
+<script src="/main.js"></script>
+<script src="/reader.js"></script>
+</body>
+</html>

@@ -2,18 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://oyekolajulius.vercel.app/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://oyekolajulius.vercel.app/library/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://oyekolajulius.vercel.app/library/developers/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://oyekolajulius.vercel.app/library/developers/javascript-variables/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://oyekolajulius.vercel.app/library/developers/python-for-loops/</loc>
+    <lastmod>2026-12-10</lastmod>
   </url>
   <url>
     <loc>https://oyekolajulius.vercel.app/library/designers/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-10</lastmod>
   </url>
 </urlset>

@@ -1,0 +1,38 @@
+{
+  "siteUrl": "https://oyekolajulius.vercel.app",
+  "owner": "Oyekola Julius",
+  "libraries": {
+    "developers": {
+      "slug": "developers",
+      "name": "Developers Library",
+      "lines": [
+        "DEVELOPERS",
+        "LIBRARY"
+      ],
+      "swash": [
+        4,
+        3
+      ],
+      "metaTitle": "Developers Library: story-led coding lessons | Oyekola Julius",
+      "metaDescription": "Free beginner programming lessons told as stories, with official sources linked.",
+      "lead": "Beginner programming lessons told as stories, with real code and linked official sources.",
+      "emptyText": "Lessons are on the way."
+    },
+    "designers": {
+      "slug": "designers",
+      "name": "Designers Library",
+      "lines": [
+        "DESIGNERS",
+        "LIBRARY"
+      ],
+      "swash": [
+        4,
+        3
+      ],
+      "metaTitle": "Designers Library | Oyekola Julius",
+      "metaDescription": "Story-led design lessons, coming soon.",
+      "lead": "Design lessons told as stories are on the way.",
+      "emptyText": "Design lessons are on the way."
+    }
+  }
+}
