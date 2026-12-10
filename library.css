@@ -341,3 +341,19 @@
 .lesson td, .lesson th { border: 1px solid rgba(128,128,128,.35); padding: 6px 10px; }
 .lesson a { text-decoration: underline; }
 .progress { position: fixed; top: 0; left: 0; height: 4px; width: 0; background: #8b5cf6; z-index: 100; }
+
+/* ----- Header spacing ----- */
+.lib-hero .container { width: 100%; max-width: 1100px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+
+/* ----- Light reading area ----- */
+.reading { background: #fbfaff; color: #231b2e; }
+.reading :is(h2, h3, p, li, strong, summary, td, th, a, span) { color: inherit; }
+.reading .lesson pre { background: #fff; color: #1f2328; border: 1px solid #ddd6ea; }
+.reading code { font-family: Consolas, Menlo, monospace; }
+.reading pre code { background: none; color: inherit; padding: 0; }
+.reading .t-com { color: #008000; }
+.reading .t-str { color: #a31515; }
+.reading .t-key { color: #0000ff; }
+.reading .t-lit { color: #0000ff; }
+.reading .t-num { color: #098658; }
+.reading .t-fn  { color: #795e26; }

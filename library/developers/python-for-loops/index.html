@@ -14,14 +14,14 @@
 <meta property="og:description" content="Learn Python for loops by helping Amaka pack and total a big bakery order without writing the same line again and again.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://oyekolajulius.vercel.app/library/developers/python-for-loops/">
-<meta property="og:image" content="https://oyekolajulius.vercel.app/headshot.jpg">
-<meta property="og:image:width" content="726">
-<meta property="og:image:height" content="726">
+<meta property="og:image" content="https://oyekolajulius.vercel.app/og/library-developers-python-for-loops.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_NG">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="For loops: packing a big order at Amaka's bakery | Oyekola Julius">
 <meta name="twitter:description" content="Learn Python for loops by helping Amaka pack and total a big bakery order without writing the same line again and again.">
-<meta name="twitter:image" content="https://oyekolajulius.vercel.app/headshot.jpg">
+<meta name="twitter:image" content="https://oyekolajulius.vercel.app/og/library-developers-python-for-loops.png">
 
 <script type="application/ld+json">
 {
@@ -109,7 +109,7 @@
 </div>
 
 <main>
-<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">For loops: packing a big order at Amaka's bakery</h1><p class="lib-lead">Learn Python for loops by helping Amaka pack and total a big bakery order without writing the same line again and again.</p></div></section><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>6 min read</span></p><article class="lesson"><h2>The situation</h2>
+<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">For loops: packing a big order at Amaka's bakery</h1><p class="lib-lead">Learn Python for loops by helping Amaka pack and total a big bakery order without writing the same line again and again.</p></div></section><div class="reading"><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>6 min read</span></p><article class="lesson"><h2>The situation</h2>
 <p>Amaka&#39;s bakery in Surulere has just won its first big order: a church committee wants bread, buns and meat pies for a Sunday event. Amaka has already put the items on a tray in her program, but she is packing them by writing one <code>print</code> line per item.</p>
 <p>With three items that&#39;s fine. Then the committee phones to say the list is growing to fifty. Her brother Chinedu, a software engineer, watches her copy and paste the same line again and again.</p>
 <p>&quot;You don&#39;t need fifty lines,&quot; Chinedu says. &quot;You need to say &#39;do this for every item on the tray&#39; once.&quot;</p>
@@ -123,15 +123,13 @@
 <p>Chinedu types a short program. Amaka&#39;s tray is a list of three things.</p>
 <p><strong>Amaka:</strong> &quot;What&#39;s <code>item</code> doing there? I never made it.&quot;</p>
 <p><strong>Chinedu:</strong> &quot;The loop makes it for you. On each round, <code>item</code> is a drawer that holds the next thing from the tray. Programmers call this a <strong>for loop</strong>.&quot;</p>
-<pre><code class="language-python">tray = [&quot;bread&quot;, &quot;buns&quot;, &quot;meat pie&quot;]
-for item in tray:
-    print(&quot;Packing&quot;, item)
-</code></pre>
+<pre><code>tray = [<span class="t-str">&quot;bread&quot;</span>, <span class="t-str">&quot;buns&quot;</span>, <span class="t-str">&quot;meat pie&quot;</span>]
+<span class="t-key">for</span> item <span class="t-key">in</span> tray:
+    <span class="t-fn">print</span>(<span class="t-str">&quot;Packing&quot;</span>, item)</code></pre>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">Packing bread
+<pre><code>Packing bread
 Packing buns
-Packing meat pie
-</code></pre>
+Packing meat pie</code></pre>
 <p><strong>After each round</strong></p>
 <table>
 <thead>
@@ -164,19 +162,17 @@ Packing meat pie
 <p>The committee wants to know the bill. Amaka has a list of prices: ₦700 for the bread, ₦250 for the buns and ₦400 for the meat pie. She wants the total, but she can&#39;t add a list in her head.</p>
 <p><strong>Amaka:</strong> &quot;Can the loop remember something between rounds?&quot;</p>
 <p><strong>Chinedu:</strong> &quot;Yes, if you make a drawer <em>before</em> the loop starts. Start <code>total</code> at zero, and add one price to it each round.&quot;</p>
-<pre><code class="language-python">prices = [700, 250, 400]
-total = 0
-for price in prices:
+<pre><code>prices = [<span class="t-num">700</span>, <span class="t-num">250</span>, <span class="t-num">400</span>]
+total = <span class="t-num">0</span>
+<span class="t-key">for</span> price <span class="t-key">in</span> prices:
     total = total + price
-    print(&quot;Running total:&quot;, total)
-print(&quot;Order total: ₦&quot; + str(total))
-</code></pre>
+    <span class="t-fn">print</span>(<span class="t-str">&quot;Running total:&quot;</span>, total)
+<span class="t-fn">print</span>(<span class="t-str">&quot;Order total: ₦&quot;</span> + <span class="t-fn">str</span>(total))</code></pre>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">Running total: 700
+<pre><code>Running total: 700
 Running total: 950
 Running total: 1350
-Order total: ₦1350
-</code></pre>
+Order total: ₦1350</code></pre>
 <p><strong>After each round</strong></p>
 <table>
 <thead>
@@ -220,14 +216,12 @@ Order total: ₦1350
 <p>Amaka wants to label the trays she bakes, numbered 1, 2 and 3. There&#39;s no list this time, just a count.</p>
 <p><strong>Amaka:</strong> &quot;Do I have to build a list of numbers first?&quot;</p>
 <p><strong>Chinedu:</strong> &quot;No. <code>range</code> hands the loop a counting sequence. <code>range(1, 4)</code> gives it 1, 2, 3.&quot;</p>
-<pre><code class="language-python">for tray_number in range(1, 4):
-    print(&quot;Baking tray&quot;, tray_number)
-</code></pre>
+<pre><code><span class="t-key">for</span> tray_number <span class="t-key">in</span> <span class="t-fn">range</span>(<span class="t-num">1</span>, <span class="t-num">4</span>):
+    <span class="t-fn">print</span>(<span class="t-str">&quot;Baking tray&quot;</span>, tray_number)</code></pre>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">Baking tray 1
+<pre><code>Baking tray 1
 Baking tray 2
-Baking tray 3
-</code></pre>
+Baking tray 3</code></pre>
 <p><strong>After each round</strong></p>
 <table>
 <thead>
@@ -263,33 +257,29 @@ Baking tray 3
 <p>Then the total starts from zero on every round, and the last price is the only one that survives. Always make the running total before the loop.</p>
 <h2>Try it yourself</h2>
 <p><strong>1. Predict first.</strong> What do you think this prints? Write your guess before you run it, in a new file.</p>
-<pre><code class="language-python">count = 0
-for loaf in [&quot;bread&quot;, &quot;bread&quot;, &quot;buns&quot;]:
-    count = count + 1
-print(count)
-</code></pre>
+<pre><code>count = <span class="t-num">0</span>
+<span class="t-key">for</span> loaf <span class="t-key">in</span> [<span class="t-str">&quot;bread&quot;</span>, <span class="t-str">&quot;bread&quot;</span>, <span class="t-str">&quot;buns&quot;</span>]:
+    count = count + <span class="t-num">1</span>
+<span class="t-fn">print</span>(count)</code></pre>
 <details>
 <summary>Show the answer</summary>
 
 <p>It prints <code>3</code>. The loop runs once for each item in the list, and each round adds 1 to <code>count</code>. It never looks at what the loaf is, only that there&#39;s one more.</p>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">3
-</code></pre>
+<pre><code>3</code></pre>
 </details>
 
 <p><strong>2. Extend the story.</strong> The committee adds a fourth item: puff-puff at ₦300. Add it to the <code>prices</code> list and print the new order total.</p>
 <details>
 <summary>Show a solution</summary>
 
-<pre><code class="language-python">prices = [700, 250, 400, 300]
-total = 0
-for price in prices:
+<pre><code>prices = [<span class="t-num">700</span>, <span class="t-num">250</span>, <span class="t-num">400</span>, <span class="t-num">300</span>]
+total = <span class="t-num">0</span>
+<span class="t-key">for</span> price <span class="t-key">in</span> prices:
     total = total + price
-print(&quot;Order total: ₦&quot; + str(total))
-</code></pre>
+<span class="t-fn">print</span>(<span class="t-str">&quot;Order total: ₦&quot;</span> + <span class="t-fn">str</span>(total))</code></pre>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">Order total: ₦1650
-</code></pre>
+<pre><code>Order total: ₦1650</code></pre>
 </details>
 
 <h2>Chinedu&#39;s recap notes</h2>
@@ -312,7 +302,7 @@ print(&quot;Order total: ₦&quot; + str(total))
 <li><a href="https://docs.python.org/3/tutorial/controlflow.html#for-statements">Python docs: <code>for</code> statements</a></li>
 <li><a href="https://docs.python.org/3/tutorial/controlflow.html#the-range-function">Python docs: the <code>range()</code> function</a></li>
 </ul>
-</article><nav class="lesson-nav"><span></span><span></span></nav></section>
+</article><nav class="lesson-nav"><span></span><span></span></nav></section></div>
 </main>
 
 

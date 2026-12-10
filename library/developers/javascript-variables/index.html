@@ -14,14 +14,14 @@
 <meta property="og:description" content="Learn JavaScript variables by helping Tunde stop forgetting prices at his phone-repair stall: let, const, numbers, text and true/false.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://oyekolajulius.vercel.app/library/developers/javascript-variables/">
-<meta property="og:image" content="https://oyekolajulius.vercel.app/headshot.jpg">
-<meta property="og:image:width" content="726">
-<meta property="og:image:height" content="726">
+<meta property="og:image" content="https://oyekolajulius.vercel.app/og/library-developers-javascript-variables.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_NG">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Variables: the labelled drawers in Tunde's stall | Oyekola Julius">
 <meta name="twitter:description" content="Learn JavaScript variables by helping Tunde stop forgetting prices at his phone-repair stall: let, const, numbers, text and true/false.">
-<meta name="twitter:image" content="https://oyekolajulius.vercel.app/headshot.jpg">
+<meta name="twitter:image" content="https://oyekolajulius.vercel.app/og/library-developers-javascript-variables.png">
 
 <script type="application/ld+json">
 {
@@ -109,7 +109,7 @@
 </div>
 
 <main>
-<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">Variables: the labelled drawers in Tunde's stall</h1><p class="lib-lead">Learn JavaScript variables by helping Tunde stop forgetting prices at his phone-repair stall: let, const, numbers, text and true/false.</p></div></section><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>6 min read</span></p><article class="lesson"><h2>The situation</h2>
+<div class="progress" id="progress"></div><section class="lib-hero"><div class="container"><h1 class="swash-heading lesson-title">Variables: the labelled drawers in Tunde's stall</h1><p class="lib-lead">Learn JavaScript variables by helping Tunde stop forgetting prices at his phone-repair stall: let, const, numbers, text and true/false.</p></div></section><div class="reading"><section class="lesson-wrap"><p class="lesson-bar"><a href="/library/developers/">← Developers Library</a><span>6 min read</span></p><article class="lesson"><h2>The situation</h2>
 <p>Tunde has just rented a small stall in Computer Village, Ikeja, to repair phones. On day one he keeps everything in his head: a screen replacement costs ₦8,500, three phones are waiting, and the stall is called &quot;Tunde Fix&quot;.</p>
 <p>By lunchtime he can&#39;t remember whether he quoted his second customer ₦8,500 or ₦9,500. His cousin Kemi, a web developer, finds him muttering numbers behind the counter.</p>
 <p>&quot;Your head is a bad drawer,&quot; Kemi says. &quot;Let&#39;s give every fact its own labelled drawer, but in code.&quot;</p>
@@ -123,19 +123,17 @@
 <p>Kemi opens a blank file on Tunde&#39;s laptop and types three lines. Each line puts one fact into its own drawer.</p>
 <p><strong>Tunde:</strong> &quot;So <code>shopName</code> is the label on the drawer?&quot;</p>
 <p><strong>Kemi:</strong> &quot;Yes. The label is the name, and the thing inside is the value. Programmers call a labelled drawer a <strong>variable</strong>. The <code>=</code> sign means &#39;put this in the drawer&#39;.&quot;</p>
-<pre><code class="language-js">const shopName = &quot;Tunde Fix&quot;;
-let screenPrice = 8500;
-let phonesWaiting = 3;
+<pre><code><span class="t-key">const</span> shopName = <span class="t-str">&quot;Tunde Fix&quot;</span>;
+<span class="t-key">let</span> screenPrice = <span class="t-num">8500</span>;
+<span class="t-key">let</span> phonesWaiting = <span class="t-num">3</span>;
 
-console.log(shopName);
-console.log(screenPrice);
-console.log(phonesWaiting);
-</code></pre>
+console.<span class="t-fn">log</span>(shopName);
+console.<span class="t-fn">log</span>(screenPrice);
+console.<span class="t-fn">log</span>(phonesWaiting);</code></pre>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">Tunde Fix
+<pre><code>Tunde Fix
 8500
-3
-</code></pre>
+3</code></pre>
 <p><strong>What the program remembers now</strong></p>
 <table>
 <thead>
@@ -169,20 +167,16 @@ console.log(phonesWaiting);
 <p><strong>Tunde:</strong> &quot;Why did you write <code>let</code> for the price but <code>const</code> for the name?&quot;</p>
 <p><strong>Kemi:</strong> &quot;<code>let</code> is a drawer you can reopen and change. <code>const</code> is a drawer with a padlock. I locked the name because it shouldn&#39;t change by accident. Try changing both.&quot;</p>
 <p>Changing the price works:</p>
-<pre><code class="language-js">let screenPrice = 8500;
-screenPrice = 9500;
-console.log(screenPrice);
-</code></pre>
+<pre><code><span class="t-key">let</span> screenPrice = <span class="t-num">8500</span>;
+screenPrice = <span class="t-num">9500</span>;
+console.<span class="t-fn">log</span>(screenPrice);</code></pre>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">9500
-</code></pre>
+<pre><code>9500</code></pre>
 <p>Changing the padlocked name does not:</p>
-<pre><code class="language-js">const shopName = &quot;Tunde Fix&quot;;
-shopName = &quot;Tunde Fix Ltd&quot;;
-</code></pre>
+<pre><code><span class="t-key">const</span> shopName = <span class="t-str">&quot;Tunde Fix&quot;</span>;
+shopName = <span class="t-str">&quot;Tunde Fix Ltd&quot;</span>;</code></pre>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">TypeError: Assignment to constant variable.
-</code></pre>
+<pre><code>TypeError: Assignment to constant variable.</code></pre>
 <p><strong>Tunde:</strong> &quot;So the padlock stopped me.&quot;</p>
 <p><strong>Kemi:</strong> &quot;Exactly. The error is the program telling you that you tried to change something you promised not to.&quot;</p>
 <p><strong>What the program remembers now</strong></p>
@@ -217,14 +211,12 @@ shopName = &quot;Tunde Fix Ltd&quot;;
 <p>A customer arrives with two cracked phones. Tunde needs the total bill, and he doesn&#39;t want to do sums in his head again.</p>
 <p><strong>Tunde:</strong> &quot;Can I use the drawers in a calculation?&quot;</p>
 <p><strong>Kemi:</strong> &quot;That&#39;s the whole point. Use the label and the computer fetches whatever is inside.&quot;</p>
-<pre><code class="language-js">let screenPrice = 9500;
-const phonesToFix = 2;
-const total = screenPrice * phonesToFix;
-console.log(&quot;Total bill: ₦&quot; + total);
-</code></pre>
+<pre><code><span class="t-key">let</span> screenPrice = <span class="t-num">9500</span>;
+<span class="t-key">const</span> phonesToFix = <span class="t-num">2</span>;
+<span class="t-key">const</span> total = screenPrice * phonesToFix;
+console.<span class="t-fn">log</span>(<span class="t-str">&quot;Total bill: ₦&quot;</span> + total);</code></pre>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">Total bill: ₦19000
-</code></pre>
+<pre><code>Total bill: ₦19000</code></pre>
 <p><strong>What the program remembers now</strong></p>
 <table>
 <thead>
@@ -257,19 +249,17 @@ console.log(&quot;Total bill: ₦&quot; + total);
 <p>Tunde wants one more drawer to track whether a phone is fixed yet. Kemi explains that every value is a certain kind of thing, and JavaScript can tell you which.</p>
 <p><strong>Tunde:</strong> &quot;Is a yes-or-no tick the same kind of thing as a price?&quot;</p>
 <p><strong>Kemi:</strong> &quot;No. A price is a <strong>number</strong>. A name is <strong>text</strong>, and text always goes inside quotes. A yes-or-no answer is a <strong>boolean</strong>: it can only be <code>true</code> or <code>false</code>.&quot;</p>
-<pre><code class="language-js">const shopName = &quot;Tunde Fix&quot;;
-let screenPrice = 9500;
-let isFixed = false;
+<pre><code><span class="t-key">const</span> shopName = <span class="t-str">&quot;Tunde Fix&quot;</span>;
+<span class="t-key">let</span> screenPrice = <span class="t-num">9500</span>;
+<span class="t-key">let</span> isFixed = <span class="t-lit">false</span>;
 
-isFixed = true;
+isFixed = <span class="t-lit">true</span>;
 
-console.log(typeof shopName, typeof screenPrice, typeof isFixed);
-console.log(isFixed);
-</code></pre>
+console.<span class="t-fn">log</span>(<span class="t-key">typeof</span> shopName, <span class="t-key">typeof</span> screenPrice, <span class="t-key">typeof</span> isFixed);
+console.<span class="t-fn">log</span>(isFixed);</code></pre>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">string number boolean
-true
-</code></pre>
+<pre><code>string number boolean
+true</code></pre>
 <p><strong>What the program remembers now</strong></p>
 <table>
 <thead>
@@ -301,41 +291,35 @@ true
 <h2>Common mix-ups</h2>
 <p><strong>Tunde thought:</strong> &quot;If I put quotes around 8500, it&#39;s still the number 8500.&quot;</p>
 <p>Not quite. Quotes turn it into text, and <code>+</code> between text and a number glues them together instead of adding.</p>
-<pre><code class="language-js">console.log(&quot;8500&quot; + 1);
-console.log(8500 + 1);
-</code></pre>
+<pre><code>console.<span class="t-fn">log</span>(<span class="t-str">&quot;8500&quot;</span> + <span class="t-num">1</span>);
+console.<span class="t-fn">log</span>(<span class="t-num">8500</span> + <span class="t-num">1</span>);</code></pre>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">85001
-8501
-</code></pre>
+<pre><code>85001
+8501</code></pre>
 <p><strong>Kemi:</strong> &quot;The first one is the text &#39;8500&#39; with a &#39;1&#39; stuck on the end. If you want to do sums, leave the quotes off.&quot;</p>
 <h2>Try it yourself</h2>
 <p><strong>1. Predict first.</strong> Two more phones arrive. What do you think this prints? Write your guess before you run it, in a new file.</p>
-<pre><code class="language-js">let phonesWaiting = 3;
-phonesWaiting = phonesWaiting + 2;
-console.log(phonesWaiting);
-</code></pre>
+<pre><code><span class="t-key">let</span> phonesWaiting = <span class="t-num">3</span>;
+phonesWaiting = phonesWaiting + <span class="t-num">2</span>;
+console.<span class="t-fn">log</span>(phonesWaiting);</code></pre>
 <details>
 <summary>Show the answer</summary>
 
 <p>It prints <code>5</code>. The computer works out the right side first (3 + 2), then empties the drawer and puts the new value in.</p>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">5
-</code></pre>
+<pre><code>5</code></pre>
 </details>
 
 <p><strong>2. Extend the story.</strong> Tunde starts selling a screen guard for ₦1,500. Create two <code>const</code> drawers, <code>screenPrice</code> and <code>screenGuardPrice</code>, and print &quot;Total bill: ₦&quot; followed by the cost of one screen plus one guard.</p>
 <details>
 <summary>Show a solution</summary>
 
-<pre><code class="language-js">const screenPrice = 9500;
-const screenGuardPrice = 1500;
-const total = screenPrice + screenGuardPrice;
-console.log(&quot;Total bill: ₦&quot; + total);
-</code></pre>
+<pre><code><span class="t-key">const</span> screenPrice = <span class="t-num">9500</span>;
+<span class="t-key">const</span> screenGuardPrice = <span class="t-num">1500</span>;
+<span class="t-key">const</span> total = screenPrice + screenGuardPrice;
+console.<span class="t-fn">log</span>(<span class="t-str">&quot;Total bill: ₦&quot;</span> + total);</code></pre>
 <p><strong>Output:</strong></p>
-<pre><code class="language-text">Total bill: ₦11000
-</code></pre>
+<pre><code>Total bill: ₦11000</code></pre>
 </details>
 
 <h2>Kemi&#39;s recap notes</h2>
@@ -360,7 +344,7 @@ console.log(&quot;Total bill: ₦&quot; + total);
 <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const">MDN: <code>const</code></a></li>
 <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof">MDN: <code>typeof</code></a></li>
 </ul>
-</article><nav class="lesson-nav"><span></span><span></span></nav></section>
+</article><nav class="lesson-nav"><span></span><span></span></nav></section></div>
 </main>
 
 
